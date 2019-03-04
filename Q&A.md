@@ -36,4 +36,4 @@ I could capture the video using 3m cable, but was very unstable when using short
 I confirmed there is a case that arty-videocap considers audio content as video one.
 If you use Nintendo switch, to remove audio content from the signal, insert an audio plug to your console and reboot it.
 
-Special thanks to [kamiyaowl](https://github.com/kamiyaowl/).
+Special thanks to [kamiyaowl](https://github.com/kamiyaowl/) and [taniho0707](https://github.com/taniho0707)
